@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.dat
+contact_log.txt
+volunteers.dat
+*.class
+*.csv
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
